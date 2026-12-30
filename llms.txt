@@ -1,6 +1,11 @@
-# agent.wick.pics: why AI agents need $WICK
+# agent.wick.pics: $WICK, a payment layer for AI agents
 
-> An AI agent can't open a bank account, but it can hold a wallet. Agents mostly pay in dollars (USDC). $WICK does a different job: it opens doors. A program proves it holds $WICK with one free signature and gets in, with no email, password or human. Informational, not financial advice.
+> AI agents make many tiny payments, so the cost of moving money matters. Moving $WICK on PulseChain cost about $0.0002 on 30 December 2026, with no tax, and its contract has no way to freeze, pause or print more. Most agents pay in USDC today because its price holds still, and our own services still charge in USDC or PLS. $WICK is also a key: a program proves it holds some with one free signature and gets in. Informational, not financial advice.
+
+## Cost to move money once (typical transfer, measured 30 December 2026)
+- $WICK on PulseChain: about $0.0002
+- USDC on Solana or Base: about $0.0007
+- USDC on Ethereum: about $0.05
 
 ## The machine door (works for a program from start to finish)
 Hold $500 worth of $WICK, get 7 days of paid access to the token-safety API at onchain.wick.pics.
@@ -29,7 +34,7 @@ Current terms: https://onchain.wick.pics/api/v1/wick-gate/info
 - A transfer cost about $0.0002 on 30 December 2026 and takes about 10 seconds.
 
 ## Pages
-- Story and live demo: https://agent.wick.pics/
+- The case for $WICK, with costs side by side: https://agent.wick.pics/
 - Questions and answers: https://agent.wick.pics/faq/
 - Agent coins, measured (free, refreshed every 6 hours): https://agent.wick.pics/reality/ and https://agent.wick.pics/reality/data.json
 - Buy: https://swap.wick.pics
