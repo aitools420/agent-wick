@@ -1,7 +1,7 @@
 {
   "name": "agent-token-reality-index",
   "description": "AI-agent tokens with two reads: (1) paper ratio = 1 − (real DEX liquidity ÷ market cap) — how un-cashable the \"market cap\" is; (2) a contract-safety verdict (honeypot/mint/owner-control/tax).",
-  "generatedAt": "2026-12-30T16:20:02.391Z",
+  "generatedAt": "2026-12-30T22:20:02.431Z",
   "source": "DexScreener (live liquidity/mcap) + GoPlus Security (live contract safety, EVM + Solana)",
   "api": {
     "description": "Want this programmatically, on any token? Token-safety + exit-liquidity as a pay-per-call API for agents — no signup, x402 (USDC on Base).",
@@ -20,11 +20,11 @@
       "chain": "base",
       "address": "0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b",
       "verifyUrl": "https://onchain.wick.pics/t/base/0x0b3e328455c4059EEb9e3f84b5543F74E24e7E1b",
-      "priceUsd": 0.3044,
-      "marketCapUsd": 200699699,
-      "realLiquidityUsd": 305223,
+      "priceUsd": 0.3092,
+      "marketCapUsd": 203306733,
+      "realLiquidityUsd": 295798,
       "liquidityToMcap": 0.0015,
-      "paperPct": 99.8,
+      "paperPct": 99.9,
       "verdict": "ALMOST ALL PAPER",
       "safety": {
         "rating": "high-risk",
@@ -38,8 +38,8 @@
       },
       "trend": {
         "windowDays": 7,
-        "paperPctDelta": 0,
-        "liquidityChangePct": -2
+        "paperPctDelta": 0.1,
+        "liquidityChangePct": -8
       }
     },
     {
@@ -48,24 +48,17 @@
       "chain": "solana",
       "address": "DuMbhu7mvQvqQHGcnikDgb4XegXJRyhUBfdU22uELiZA",
       "verifyUrl": "https://dexscreener.com/solana/DuMbhu7mvQvqQHGcnikDgb4XegXJRyhUBfdU22uELiZA",
-      "priceUsd": 0.0001996,
-      "marketCapUsd": 1472767,
-      "realLiquidityUsd": 8185,
-      "liquidityToMcap": 0.0056,
-      "paperPct": 99.4,
+      "priceUsd": 0.0001943,
+      "marketCapUsd": 1456897,
+      "realLiquidityUsd": 7986,
+      "liquidityToMcap": 0.0055,
+      "paperPct": 99.5,
       "verdict": "ALMOST ALL PAPER",
-      "safety": {
-        "rating": "caution",
-        "flags": [
-          "mint authority active",
-          "mutable metadata"
-        ],
-        "source": "GoPlus (Solana)"
-      },
+      "safety": null,
       "trend": {
         "windowDays": 7,
-        "paperPctDelta": -0.1,
-        "liquidityChangePct": 1
+        "paperPctDelta": 0.1,
+        "liquidityChangePct": -4
       }
     },
     {
@@ -74,11 +67,11 @@
       "chain": "base",
       "address": "0x4F9Fd6Be4a90f2620860d680c0d4d5Fb53d1A825",
       "verifyUrl": "https://onchain.wick.pics/t/base/0x4F9Fd6Be4a90f2620860d680c0d4d5Fb53d1A825",
-      "priceUsd": 0.01073,
-      "marketCapUsd": 10613699,
-      "realLiquidityUsd": 435258,
-      "liquidityToMcap": 0.041,
-      "paperPct": 95.9,
+      "priceUsd": 0.01075,
+      "marketCapUsd": 10466463,
+      "realLiquidityUsd": 436234,
+      "liquidityToMcap": 0.0417,
+      "paperPct": 95.8,
       "verdict": "MOSTLY PAPER",
       "safety": {
         "rating": "clean",
@@ -89,8 +82,8 @@
       },
       "trend": {
         "windowDays": 7,
-        "paperPctDelta": 0,
-        "liquidityChangePct": 1
+        "paperPctDelta": -0.1,
+        "liquidityChangePct": 0
       }
     },
     {
@@ -99,49 +92,11 @@
       "chain": "solana",
       "address": "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
       "verifyUrl": "https://dexscreener.com/solana/9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
-      "priceUsd": 0.06696,
-      "marketCapUsd": 66974763,
-      "realLiquidityUsd": 3926602,
-      "liquidityToMcap": 0.0586,
-      "paperPct": 94.1,
-      "verdict": "MOSTLY PAPER",
-      "safety": null,
-      "trend": {
-        "windowDays": 7,
-        "paperPctDelta": 0,
-        "liquidityChangePct": 3
-      }
-    },
-    {
-      "symbol": "ARC",
-      "name": "arc (Rig) — the Rust agent-framework token",
-      "chain": "solana",
-      "address": "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump",
-      "verifyUrl": "https://dexscreener.com/solana/61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump",
-      "priceUsd": 0.03249,
-      "marketCapUsd": 32504575,
-      "realLiquidityUsd": 2501871,
-      "liquidityToMcap": 0.077,
-      "paperPct": 92.3,
-      "verdict": "MOSTLY PAPER",
-      "safety": null,
-      "trend": {
-        "windowDays": 7,
-        "paperPctDelta": 0.7,
-        "liquidityChangePct": 12
-      }
-    },
-    {
-      "symbol": "ZEREBRO",
-      "name": "Zerebro — actively traded, still mostly paper",
-      "chain": "solana",
-      "address": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
-      "verifyUrl": "https://dexscreener.com/solana/8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
-      "priceUsd": 0.02206,
-      "marketCapUsd": 22206238,
-      "realLiquidityUsd": 2028107,
-      "liquidityToMcap": 0.0913,
-      "paperPct": 90.9,
+      "priceUsd": 0.06535,
+      "marketCapUsd": 65196475,
+      "realLiquidityUsd": 3889696,
+      "liquidityToMcap": 0.0597,
+      "paperPct": 94,
       "verdict": "MOSTLY PAPER",
       "safety": {
         "rating": "clean",
@@ -150,7 +105,49 @@
       },
       "trend": {
         "windowDays": 7,
-        "paperPctDelta": -0.2,
+        "paperPctDelta": -0.1,
+        "liquidityChangePct": 0
+      }
+    },
+    {
+      "symbol": "ARC",
+      "name": "arc (Rig) — the Rust agent-framework token",
+      "chain": "solana",
+      "address": "61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump",
+      "verifyUrl": "https://dexscreener.com/solana/61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump",
+      "priceUsd": 0.03153,
+      "marketCapUsd": 31738134,
+      "realLiquidityUsd": 2471248,
+      "liquidityToMcap": 0.0779,
+      "paperPct": 92.2,
+      "verdict": "MOSTLY PAPER",
+      "safety": {
+        "rating": "clean",
+        "flags": [],
+        "source": "GoPlus (Solana)"
+      },
+      "trend": {
+        "windowDays": 7,
+        "paperPctDelta": 0.6,
+        "liquidityChangePct": 9
+      }
+    },
+    {
+      "symbol": "ZEREBRO",
+      "name": "Zerebro — actively traded, still mostly paper",
+      "chain": "solana",
+      "address": "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+      "verifyUrl": "https://dexscreener.com/solana/8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+      "priceUsd": 0.02229,
+      "marketCapUsd": 21977028,
+      "realLiquidityUsd": 2043388,
+      "liquidityToMcap": 0.093,
+      "paperPct": 90.7,
+      "verdict": "MOSTLY PAPER",
+      "safety": null,
+      "trend": {
+        "windowDays": 7,
+        "paperPctDelta": -0.4,
         "liquidityChangePct": 0
       }
     },
@@ -160,17 +157,17 @@
       "chain": "solana",
       "address": "CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump",
       "verifyUrl": "https://dexscreener.com/solana/CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump",
-      "priceUsd": 0.00996,
-      "marketCapUsd": 10010590,
-      "realLiquidityUsd": 933874,
-      "liquidityToMcap": 0.0933,
-      "paperPct": 90.7,
+      "priceUsd": 0.009869,
+      "marketCapUsd": 9845481,
+      "realLiquidityUsd": 927012,
+      "liquidityToMcap": 0.0942,
+      "paperPct": 90.6,
       "verdict": "MOSTLY PAPER",
       "safety": null,
       "trend": {
         "windowDays": 7,
-        "paperPctDelta": 0.2,
-        "liquidityChangePct": 3
+        "paperPctDelta": 0.1,
+        "liquidityChangePct": 2
       }
     },
     {
@@ -179,17 +176,17 @@
       "chain": "solana",
       "address": "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP",
       "verifyUrl": "https://dexscreener.com/solana/KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP",
-      "priceUsd": 0.008365,
-      "marketCapUsd": 8422289,
-      "realLiquidityUsd": 1135000,
-      "liquidityToMcap": 0.1348,
-      "paperPct": 86.5,
+      "priceUsd": 0.008346,
+      "marketCapUsd": 8196869,
+      "realLiquidityUsd": 1137568,
+      "liquidityToMcap": 0.1388,
+      "paperPct": 86.1,
       "verdict": "THINLY BACKED",
       "safety": null,
       "trend": {
         "windowDays": 7,
-        "paperPctDelta": -0.9,
-        "liquidityChangePct": -4
+        "paperPctDelta": 0,
+        "liquidityChangePct": 5
       }
     },
     {
@@ -198,11 +195,11 @@
       "chain": "base",
       "address": "0x731814e491571A2e9eE3c5b1F7f3b962eE8f4870",
       "verifyUrl": "https://onchain.wick.pics/t/base/0x731814e491571A2e9eE3c5b1F7f3b962eE8f4870",
-      "priceUsd": 0.0005747,
-      "marketCapUsd": 559421,
-      "realLiquidityUsd": 116813,
-      "liquidityToMcap": 0.2088,
-      "paperPct": 79.1,
+      "priceUsd": 0.0005662,
+      "marketCapUsd": 555412,
+      "realLiquidityUsd": 114515,
+      "liquidityToMcap": 0.2062,
+      "paperPct": 79.4,
       "verdict": "THINLY BACKED",
       "safety": {
         "rating": "clean",
@@ -213,8 +210,8 @@
       },
       "trend": {
         "windowDays": 7,
-        "paperPctDelta": -0.5,
-        "liquidityChangePct": 3
+        "paperPctDelta": -0.2,
+        "liquidityChangePct": -4
       }
     },
     {
@@ -223,11 +220,11 @@
       "chain": "base",
       "address": "0x55cD6469F597452B5A7536e2CD98fDE4c1247ee4",
       "verifyUrl": "https://onchain.wick.pics/t/base/0x55cD6469F597452B5A7536e2CD98fDE4c1247ee4",
-      "priceUsd": 0.001859,
-      "marketCapUsd": 1828301,
-      "realLiquidityUsd": 670806,
-      "liquidityToMcap": 0.3669,
-      "paperPct": 63.3,
+      "priceUsd": 0.001807,
+      "marketCapUsd": 1804834,
+      "realLiquidityUsd": 652047,
+      "liquidityToMcap": 0.3613,
+      "paperPct": 63.9,
       "verdict": "relatively backed",
       "safety": {
         "rating": "clean",
@@ -238,8 +235,8 @@
       },
       "trend": {
         "windowDays": 7,
-        "paperPctDelta": -0.7,
-        "liquidityChangePct": 3
+        "paperPctDelta": -0.1,
+        "liquidityChangePct": -4
       }
     }
   ]
